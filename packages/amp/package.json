@@ -18,9 +18,9 @@
   "dependencies": {
     "@marquee/contracts": "workspace:*",
     "@marquee/observability": "workspace:*",
-    "@svrooij/sonos": "^2.5.0",
-    "fastify": "^5.12.5",
-    "smol-toml": "^1.9.0"
+    "@svrooij/sonos": "^2.7.0",
+    "fastify": "^5.12.8",
+    "smol-toml": "^1.9.1"
   },
   "devDependencies": {
     "@types/node": "^22.7.5",
